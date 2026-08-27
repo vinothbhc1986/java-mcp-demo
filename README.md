@@ -41,7 +41,8 @@ flowchart LR
 
 ## Prerequisites
 
-- JDK 25 (`java -version` should report version 25)
+- Java 17
+
 - VS Code with the **Extension Pack for Java** and **Spring Boot Extension Pack**
 - GitHub Copilot access for the Copilot and MCP workflow
 
